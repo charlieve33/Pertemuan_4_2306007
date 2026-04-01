@@ -7,6 +7,6 @@ Menampilkan nama dan gambar produk
 Tombol ➕ untuk menambah jumlah
 Tombol ➖ untuk mengurangi jumlah (minimal 0)
 Total harga otomatis dihitung (harga × jumlah)
-⚙️ Cara Kerja
 
+⚙️ Cara Kerja
 Aplikasi menggunakan StatefulWidget untuk mengelola perubahan data. Setiap kali tombol ditekan, fungsi setState() akan memperbarui jumlah produk dan total harga secara langsung.
